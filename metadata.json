@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "name": "ANIMAL HEALTH AI",
+  "description": "animal disease diagnostic tool powered by AI with nearby clinic discovery"
+}
